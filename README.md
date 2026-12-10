@@ -1,34 +1,40 @@
-<!--
-## Hi there 👋
+# Hi, I'm Ziqi (Sherry) Fang 👋
 
+💻 Software Engineer — M.S. Software Engineering, Carnegie Mellon University (Dec 2026) · B.S. Computer Science, UC Santa Cruz
 
-**SherryFang1207/SherryFang1207** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Most recently: Full-Stack Software Engineer Intern @ **Handshake AI** (May–Aug 2026), where I built a Pipeline Editor for multi-stage AI data annotation workflows — a persisted graph model shared across client state, APIs, and PostgreSQL, with fail-closed routing validation and backward-compatible schema migrations, shipped behind feature flags with Datadog monitoring.
 
-Here are some ideas to get you started:
+🤖 Now exploring applied AI / agentic systems: how to turn probabilistic models into reliable software — agent harnesses, tool calling, context management, structured outputs, and MCP.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔎 Currently looking for my next full-time role in product engineering, full-stack / backend development, and applied AI — and building in public while I search.
 
-### Hi, I'm Sherry 👋
+## Featured work
 
-💻 Software Engineering @ **Carnegie Mellon University** (Silicon Valley)<br/>
-🚀 Incoming Full-stack SWE Intern @ **Handshake** — and lately falling down the rabbit holes of **AI Engineering**, **Distributed Systems**, and **Data Science**<br/>
-🌱 Building **CampusLoop** (a student marketplace) and **Nudge** (an AI finance companion) in React Native — figuring it out as I go<br/>
-📚 Currently working through the GOAT shelf: *DDIA* (2nd ed., Kleppmann) and *AI Engineering* (Chip Huyen). Learning in public because explaining it is how I actually learn it<br/>
-🛠️ Usually reaching for: TypeScript · React Native · Python · Go · PostgreSQL · Docker · the cloud<br/>
-🎮 Off the clock: cooking, singing, drawing, learning languages & accents (Japanese, Korean, Cantonese...), and enjoying cozy games<br/>
-📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/ziqi-fang/) · [Email](mailto:sherrybunny77@gmail.com)
+**Handshake AI — Pipeline Editor** *(private company repo — described, not linked)*
+Multi-stage AI data annotation workflows, evolved from a linear workflow into a flexible graph-based system without disrupting existing users. TypeScript / React, Node.js, PostgreSQL.
 
-I love meeting people who are building things (like things, literally anything that interests you!) or learning in public — whether it's to collab, swap notes, or just say hi, my inbox is open and please don't hesitate to reach out! ♡(ෆ˙ᵕ˙ෆ)♡
+**[AIOT](https://github.com/SherryFang1207/AIOT) — agentic vulnerability discovery research**
+Graduate research inspired by Google's Big Sleep, investigating levels of automation in AI-assisted vulnerability discovery. I led a reusable agent harness coordinating LLM reasoning, external tools, bounded execution, logging, and evaluation. Key finding: successful agent execution does not necessarily imply successful vulnerability discovery.
 
-<!-- GitHub stats — powered by anuraghazra/github-readme-stats -->
-[![Sherry's GitHub stats](https://github-readme-stats.vercel.app/api?username=SherryFang1207&count_private=true&show_icons=true&theme=tokyonight&hide_rank=false)](https://github.com/anuraghazra/github-readme-stats)
+**Jobzilla** *(in progress — not launched)*
+A job-search assistant I'm building around human-in-the-loop execution, reliable browser automation, and transparent AI usage. Applications are drafted and filled by the agent, but only submitted after review.
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SherryFang1207&layout=compact&theme=tokyonight&count_private=true)](https://github.com/anuraghazra/github-readme-stats)
+**[containers-devops](https://github.com/SherryFang1207/containers-devops)** — login/profile/chat microservices on Kubernetes with Helm, Ingress, Redis WebSockets, and GitHub Actions CI/CD.
+
+**[Loopy](https://github.com/SherryFang1207/Loopy)** and **[Nudge](https://github.com/SherryFang1207/Nudge)** — React Native product work: a second-hand marketplace for CMU students, and an AI spending-companion pitch demo.
+
+## Stack I reach for
+
+Python · TypeScript / JavaScript · Go · Java · React / Next.js · React Native · Node.js · Flask / FastAPI · PostgreSQL · AWS · GCP · Docker / Kubernetes · LLM agents · tool calling · MCP · RAG
+
+AWS Certified Solutions Architect – Associate · AWS Certified Cloud Practitioner
+
+## Currently learning
+
+*Designing Data-Intensive Applications* (Kleppmann) and *AI Engineering* (Chip Huyen) — learning in public, because explaining it is how I actually learn it.
+
+🎮 Off the clock: cooking, singing, drawing, learning languages & accents (Japanese, Korean, Cantonese...), and cozy games.
+
+📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/ziqi-fang/) · sherrybunny77@gmail.com
+
+I love meeting people who are building things or learning in public — to collab, swap notes, or just say hi, my inbox is open!
